@@ -1,0 +1,86 @@
+/* AZTMM Gaming Labs: the arcade at midnight, for every page behind the front hall. Loaded last, over studio.css. (c) 2026 AZTMM HLDGS LLC. */
+@font-face{font-family:'AZTMM Arcade';src:url(../fonts/aztmm-arcade.woff2) format('woff2');font-display:swap}
+:root{
+  --ink-0:#07051a; --ink-1:#0d0a2a; --ink-2:#171043; --line:rgba(150,120,255,.24); --line-2:rgba(150,120,255,.46);
+  --text:#f3eeff; --text-2:#cfc4ff; --text-3:#a99ce0;
+  --gold:#ffe23a; --gold-2:#fff08a; --on-gold:#0a0418; --test:#ffe23a;
+  --neon:#ff2a9a; --ice:#1ee8ff; --arc:'AZTMM Arcade','Outfit',Impact,sans-serif;
+  --serif:var(--arc); --disp:var(--arc); --r-btn:0px; --r-media:0px; --lift:0 0 0 2px var(--neon),0 0 60px rgba(255,42,154,.35);
+}
+.studio:not(.home) *{--p-disp:var(--arc)!important;--p-dw:400!important;--p-ds:normal!important;--p-track:0!important;--p-acc:var(--gold)!important;--p-accink:var(--on-gold)!important}
+.studio:not(.home) body{background:radial-gradient(1200px 700px at 85% 0,#2a0f52,transparent 70%),radial-gradient(1000px 900px at 0 45%,#1a0b46,transparent 70%),var(--ink-0)!important}
+
+/* chrome lettering, as over the cabinet */
+.studio h1,.studio .psec-h,.studio .ssec-head h2,.studio .next-name,.studio .lab-title,.studio .sec-title,.studio .st-title,.studio .proj-h1{
+  font-family:var(--arc)!important;font-weight:400!important;font-style:normal!important;text-transform:uppercase!important;letter-spacing:0!important;line-height:1!important;
+  color:#fff!important;background:linear-gradient(#fff 6%,#8ff3ff 30%,#27b8ff 50%,#7a3df0 56%,#ff2a9a 78%,#ff7ac0 96%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+  filter:drop-shadow(0 .045em 0 #000) drop-shadow(0 0 20px rgba(255,42,154,.4));text-wrap:balance}
+.studio .shero-title,.studio .pname,.studio .proj-h1{font-size:clamp(48px,9.4vw,140px)!important}
+.studio .psec-h,.studio .ssec-head h2{font-size:clamp(30px,4.6vw,62px)!important}
+.studio h3,.studio h4,.studio .cards figcaption b,.studio .xdl dt,.studio .tile-name,.studio .cast-card h3{font-family:var(--arc)!important;font-weight:400!important;font-style:normal!important;text-transform:uppercase!important;letter-spacing:0!important;line-height:1.12!important;color:var(--ice)}
+.studio .scard h3 a{color:var(--ice)}.studio .scard h3 a:hover{color:var(--gold)}
+.studio .scard h3{font-size:clamp(20px,1.9vw,26px)}
+.studio .cards figcaption b{font-size:19px}
+.studio .prose h3,.studio .psec h3{font-size:22px}
+
+/* labels: lamp yellow */
+.studio .eyebrow,.studio .eyebrow a,.studio .crumb,.studio .crumb a,.studio .stage-status,.studio .status,.studio .tshelf-h,.studio .say-stars legend,.studio .say-l,.studio .role,.studio .facts dt,.studio .code,.studio .tile-code{font-family:var(--arc)!important;font-weight:400!important;font-style:normal!important;letter-spacing:.03em!important}
+.studio .eyebrow,.studio .eyebrow a,.studio .phero-copy .crumb a{color:var(--gold)}
+.studio .eyebrow,.studio .crumb,.studio .stage-status,.studio .status{font-size:15px!important}
+.studio figcaption,.studio .shot figcaption,.studio .xcard .role,.studio .cast-card .role{font-style:normal!important;color:var(--text-2)!important}
+.studio .xcard .role,.studio .cast-card .role{color:var(--gold)!important;font-size:15px!important}
+
+/* bar */
+.studio .bar.solid,.studio:not(.home) .bar{background:rgba(7,5,26,.88);border-bottom:2px solid var(--neon);box-shadow:0 0 24px rgba(255,42,154,.4)}
+.studio .wordmark b{font:400 24px/1 var(--arc);letter-spacing:.02em}
+.studio .wordmark i{font:400 15px/1 var(--arc);color:var(--gold)}
+.studio .bar nav a{font:400 16px/1 var(--arc)!important;text-transform:uppercase;color:#fff}
+.studio .bar nav a.navx:hover,.studio .bar nav a[aria-current]{color:var(--ice);text-shadow:0 0 14px rgba(30,232,255,.8)}
+
+/* the coin button */
+.studio .sbtn,.studio .btn{font:400 17px/1 var(--arc)!important;text-transform:uppercase!important;letter-spacing:0!important;border:2px solid var(--ink-0)!important;border-radius:0!important;margin:4px}
+.studio .sbtn.primary,.studio .btn.act,.studio .bar nav .sbtn.primary{background:var(--neon)!important;color:#0a0418!important;box-shadow:0 0 0 2px var(--gold),0 0 26px rgba(255,42,154,.45)}
+.studio .sbtn.primary:hover,.studio .btn.act:hover{background:#ff62b6!important;box-shadow:0 0 0 2px var(--gold),0 0 44px rgba(255,42,154,.85)}
+.studio .sbtn.ghost,.studio .btn.ghost{background:rgba(7,5,26,.7)!important;color:var(--ice)!important;box-shadow:0 0 0 2px var(--ice),0 0 18px rgba(30,232,255,.28)}
+.studio .sbtn.ghost:hover,.studio .btn.ghost:hover{background:rgba(30,232,255,.18)!important;box-shadow:0 0 0 2px var(--ice),0 0 34px rgba(30,232,255,.7)}
+.studio .bar nav .sbtn.small{min-height:36px}
+a.quiet{font:400 16px/1.2 var(--arc);text-transform:uppercase;border-color:var(--neon)}
+
+/* screens: every picture sits in a tube of light */
+.studio .scard-media,.studio .feature-media figure,.studio .strip a,.studio .cards figure img,.studio .gallery img,.studio .clip-frame,.studio .film-wide,.studio .cine .cine-tall,.studio .tshelf button,.studio .stage-media{box-shadow:0 0 0 2px var(--ice),0 0 24px rgba(30,232,255,.22)}
+.studio .cards>:nth-child(even) .scard-media,.studio .cards>figure:nth-child(even) img,.studio .gallery>:nth-child(even) img,.studio .strip>:nth-child(even) a,.studio .feature-media figure:nth-child(even),.studio .tshelf>:nth-child(even) button{box-shadow:0 0 0 2px var(--neon),0 0 24px rgba(255,42,154,.25)}
+.studio .scard-media:hover,.studio .cards figure:hover img,.studio .gallery .open:hover img,.studio .strip a:hover,.studio .tshelf button:hover{box-shadow:0 0 0 3px var(--gold),0 0 44px rgba(255,226,58,.4)}
+.studio .scard-media::after{box-shadow:none}
+.studio .xcard,.studio .cast-card,.studio .tile,.studio .playbox,.studio .invite,.studio .tellus{background:rgba(13,10,42,.86)!important;border:2px solid rgba(255,42,154,.75)!important;border-radius:0;box-shadow:0 0 22px rgba(255,42,154,.18)}
+.studio .playbox,.studio .tellus{border-color:var(--ice)!important;box-shadow:0 0 26px rgba(30,232,255,.18)}
+.studio .tellus b,.studio .tellus a{color:var(--gold)}
+.studio .swatches code{color:var(--text-2)}
+.studio .tracks button[aria-current=true],.studio .pindex a[aria-current]{text-shadow:0 0 12px rgba(255,226,58,.5)}
+.studio .pindex a{font:400 15px/1.25 var(--arc)}
+
+/* the zigzag that runs round the arcade wall */
+.studio .psec,.studio .foot{border-top:0;position:relative}
+.studio .psec::before,.studio .foot::before,.studio .ssec-head::before{content:"";display:block;height:44px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44'%3E%3Cpath d='M-2 20 11 7 22 18 33 7 46 20' fill='none' stroke='%23ff2a9a' stroke-width='4'/%3E%3Cpath d='M-2 38 11 25 22 36 33 25 46 38' fill='none' stroke='%231ee8ff' stroke-width='4'/%3E%3C/svg%3E") 0 0 repeat-x;filter:drop-shadow(0 0 7px rgba(255,42,154,.8))}
+.studio .psec::before{width:176px;margin-bottom:22px}
+.studio .ssec-head::before{width:176px;flex:0 0 100%;max-width:176px;margin-right:100%}
+.studio .foot{background:#04030f;padding-top:0}.studio .foot::before{margin-bottom:48px}
+.studio .foot .wordmark b{font-size:34px}
+
+/* the scan lines of the tube, over the opening picture only */
+.studio .phero-media::before,.studio .shero-shade::after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:repeating-linear-gradient(transparent 0 2px,rgba(4,2,16,.16) 2px 3px)}
+.studio .phero-shade{background:linear-gradient(180deg,rgba(7,5,26,.5) 0,rgba(7,5,26,0) 30%,rgba(7,5,26,.86) 84%,var(--ink-0) 100%)!important}
+.studio .shero-shade{background:linear-gradient(180deg,rgba(7,5,26,.55) 0,rgba(7,5,26,0) 24%,rgba(7,5,26,0) 45%,rgba(7,5,26,.86) 84%,var(--ink-0) 100%),linear-gradient(90deg,rgba(7,5,26,.55),rgba(7,5,26,0) 60%)}
+.studio .legal h1{font-size:clamp(40px,7vw,84px)}.studio .legal h2{font-family:var(--arc)!important;font-size:24px;text-transform:uppercase;color:var(--ice)}
+
+/* the Lab, terms and privacy pages take their ground from site.css, which has a light version: there is one arcade, and it is dark */
+html.studio.studio:not([data-x]){--ground:#07051a;--bench:#0d0a2a;--ink:#f3eeff;--dim:#cfc4ff;--lamp:#ffe23a;--lamp-ink:#0a0418;--line:rgba(150,120,255,.24);color-scheme:dark}
+.studio .phero{background:var(--ink-0)}
+.studio .sec-title{font-size:clamp(32px,5.4vw,76px)!important}
+.studio .lab-holds,.studio .board-sec{background:rgba(23,16,67,.55)!important;border-block:2px solid rgba(255,42,154,.4)}
+.studio .holds li{border-color:var(--neon)!important}.studio .holds p{color:var(--text-2)}
+.studio .board .col{background:rgba(7,5,26,.55)!important;border-top:3px solid var(--ice)!important}.studio .col-h{color:var(--gold)!important;font-size:17px!important}.studio .col-h b{font-family:var(--arc);color:#fff}
+.studio .tile-name{font-size:17px!important}
+p.quiet{font:400 14px/1.5 var(--sans);color:var(--text-3);border:0}
+@media (max-width:640px){.studio .bar-in{gap:10px;padding:0 14px}.studio .wordmark{gap:7px}.studio .bar .wordmark .mark{width:36px;height:36px}.studio .bar .wordmark b{font-size:19px}.studio .bar nav{gap:0}.studio .bar nav a{font-size:13px!important}.studio .bar nav a.navx{padding:10px 6px}.studio .bar nav .sbtn.small{padding:0 9px;margin:3px 3px 3px 6px}}
+
+.studio .legal-in{padding-top:56px}

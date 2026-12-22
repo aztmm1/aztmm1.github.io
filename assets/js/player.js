@@ -32,7 +32,7 @@
 
   var KEY = 'lea-player';                 /* 'closed' or 'paused', for this visit only */
   var KEY_AT = 'lea-player-at';           /* 'track|second', for this visit only */
-  var ARTIST = 'Lea · AZTMM Gaming Labs';
+  var ARTIST = 'Astralea · AZTMM Gaming Labs';
   var script = document.currentScript;
   var BASE = new URL('../../media/lea/music/', script ? script.src : location.href).href;
 
@@ -69,7 +69,7 @@
 
   /* ---- the bar ---- */
   var bar = document.createElement('div');
-  bar.className = 'lp'; bar.setAttribute('role', 'region'); bar.setAttribute('aria-label', 'Lea music');
+  bar.className = 'lp'; bar.setAttribute('role', 'region'); bar.setAttribute('aria-label', 'Astralea music');
   var line = document.createElement('div'); line.className = 'lp-line'; line.setAttribute('aria-hidden', 'true');
   var fill = document.createElement('i'); line.appendChild(fill);
   var row = document.createElement('div'); row.className = 'lp-row';
@@ -77,7 +77,7 @@
   var bPrev = btn('lp-b', 'Previous track', ICON.prev);
   var bNext = btn('lp-b', 'Next track', ICON.next);
   var now = document.createElement('div'); now.className = 'lp-now';
-  now.innerHTML = '<span class="lp-eye">Lea</span><span class="lp-title" role="status" aria-live="polite"></span>';
+  now.innerHTML = '<span class="lp-eye">Astralea</span><span class="lp-title" role="status" aria-live="polite"></span>';
   var eTitle = now.querySelector('.lp-title');
   var bList = btn('lp-b lp-tracks', 'Track list', ICON.list);
   bList.setAttribute('aria-expanded', 'false'); bList.setAttribute('aria-controls', 'lp-list');
@@ -86,7 +86,7 @@
 
   var panel = document.createElement('div');
   panel.className = 'lp-panel'; panel.id = 'lp-list'; panel.hidden = true;
-  var ol = document.createElement('ol'); ol.setAttribute('aria-label', 'Lea tracks');
+  var ol = document.createElement('ol'); ol.setAttribute('aria-label', 'Astralea tracks');
   var items = TRACKS.map(function (t, i) {
     var li = document.createElement('li'), b = document.createElement('button');
     b.type = 'button';
@@ -108,7 +108,7 @@
     items.forEach(function (b, i) { if (i === at) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current'); });
     fill.style.width = '0%';
     if ('mediaSession' in navigator && window.MediaMetadata) {
-      navigator.mediaSession.metadata = new MediaMetadata({ title: TRACKS[at].title, artist: ARTIST, album: 'Lea' });
+      navigator.mediaSession.metadata = new MediaMetadata({ title: TRACKS[at].title, artist: ARTIST, album: 'Astralea' });
     }
   }
   function ensureAudio() {

@@ -39,6 +39,15 @@ recorded instruments from VS Chamber Orchestra 2: Community Edition by Versilian
 santoor, the kalimba, the tabla, the shamisen and the handpan are modelled in code and use no recordings.
 
 ======================================================================
+SOUND AND MODELS IN KING ARTHUR, KALEVALA AND INSERT COIN
+======================================================================
+King Arthur plays Gustav Holst, The Planets, recorded by the United States Air Force Heritage of America Band (public domain).
+Its sound effects are recordings released under CC0 1.0 on OpenGameArt: 80 CC0 RPG SFX, sfx_breaking_and_falling, RPG Sound Pack
+by artisticdude, sword and sword clash by StarNinjas, and rain-thunder.
+The characters, their movements, plants and the husky are built from models by Quaternius, released under CC0 1.0. Some movements are from Mixamo by Adobe.
+Their lettering is Cinzel, Cormorant Garamond, Press Start 2P and VT323, all under the SIL Open Font License 1.1.
+
+======================================================================
 BIG SHOULDERS DISPLAY
 ======================================================================
 Copyright 2019 The Big Shoulders Project Authors (https://github.com/xotypeco/big_shoulders)

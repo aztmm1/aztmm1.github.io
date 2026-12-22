@@ -343,3 +343,6 @@ html.has-lp body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}      /
 .say-done{margin:0;font:400 clamp(28px,3.4vw,40px)/1.15 var(--serif)}
 @media (hover:hover){ .say-stars label:hover{color:var(--text);border-color:var(--text-2)} .say-stars label.on:hover{color:var(--gold-2);border-color:var(--gold-2)} }
 @media (max-width:380px){ .say-stars div{gap:6px} .say-stars label{width:46px;height:46px} }
+
+/* phones: the Projects link stays in the bar; the section index on a project page scrolls without widening it */
+@media (max-width:640px){ .studio .bar nav a.navx.keep{display:inline-flex} html.studio{overflow-x:clip} .scard .acts{flex-wrap:wrap} .sbtn{white-space:nowrap} }

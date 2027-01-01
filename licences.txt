@@ -48,6 +48,19 @@ The characters, their movements, plants and the husky are built from models by Q
 Their lettering is Cinzel, Cormorant Garamond, Press Start 2P and VT323, all under the SIL Open Font License 1.1.
 
 ======================================================================
+MERLIN AND THE KING
+======================================================================
+Music: Gustav Holst, The Planets, recorded by the United States Air Force Heritage of America Band (public domain).
+Recorded sounds, all released under CC0 1.0: the Sunset Editorial Sound Effects Library (Craig Smith's USC collection) on the
+Internet Archive; 50 RPG sound effects by Kenney, Fantozzi's Footsteps, 80 CC0 RPG SFX, sfx_breaking_and_falling, RPG Sound Pack
+by artisticdude, sword and sword clash by StarNinjas, and rain-thunder on OpenGameArt.
+Sky, stone, wood, ground, rocks, leaves and grass are made from photographs and scans by Poly Haven, released under CC0 1.0.
+The characters stand on base figures and movements by Quaternius, released under CC0 1.0. Some movements are from Mixamo by Adobe.
+The voices are AI voices, spoken with the Kokoro speech model (Apache License 2.0).
+The lettering is Cinzel and Cormorant Garamond, under the SIL Open Font License 1.1.
+The game runs on three.js and meshoptimizer, both under the MIT License.
+
+======================================================================
 BIG SHOULDERS DISPLAY
 ======================================================================
 Copyright 2019 The Big Shoulders Project Authors (https://github.com/xotypeco/big_shoulders)

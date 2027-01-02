@@ -48,7 +48,7 @@
 
   /* ---- the shelf ---- */
   var shelf = $('.shelf'), row = $('.row'), run = 0;
-  function sizeShelf() { run = Math.max(0, row.scrollWidth - innerWidth); shelf.style.height = still ? 'auto' : (run + innerHeight) + 'px'; if (still) { row.parentNode.style.overflowX = 'auto'; } }
+  function sizeShelf() { if (!row || !shelf) return; run = Math.max(0, row.scrollWidth - innerWidth); shelf.style.height = still ? 'auto' : (run + innerHeight) + 'px'; if (still) { row.parentNode.style.overflowX = 'auto'; } }
   sizeShelf(); addEventListener('resize', sizeShelf); addEventListener('load', sizeShelf);
   $$('.poster').forEach(function (c) {
     c.addEventListener('pointermove', function (e) { var r = c.getBoundingClientRect(), x = (e.clientX - r.left) / r.width * 2 - 1, y = (e.clientY - r.top) / r.height * 2 - 1; c.style.setProperty('--ry', x * 13 + 'deg'); c.style.setProperty('--rx', -y * 9 + 'deg'); c.style.setProperty('--tx', -x * 5); c.style.setProperty('--ty', -y * 4); });
@@ -66,7 +66,7 @@
   function frame(T) {
     var dt = Math.min(0.05, (T - last) / 1000); last = T; sx += (mx - sx) * Math.min(1, dt * 5); sy += (my - sy) * Math.min(1, dt * 5);
     var r = pick.getBoundingClientRect(); if (r.bottom > 0 && r.top < innerHeight) { pick.style.setProperty('--mx', sx.toFixed(3)); pick.style.setProperty('--my', sy.toFixed(3)); pads(); }
-    var s = shelf.getBoundingClientRect(); if (s.top < innerHeight && s.bottom > 0) row.style.transform = 'translate3d(' + (-clamp(-s.top, 0, run)) + 'px,0,0)';
+    var s = shelf ? shelf.getBoundingClientRect() : {top: 1e9, bottom: -1}; if (s.top < innerHeight && s.bottom > 0) row.style.transform = 'translate3d(' + (-clamp(-s.top, 0, run)) + 'px,0,0)';
     requestAnimationFrame(frame);
   }
   if (!still) requestAnimationFrame(frame);

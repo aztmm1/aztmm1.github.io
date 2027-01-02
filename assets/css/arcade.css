@@ -105,7 +105,7 @@ p{margin:0}
 /* films */
 .films{background:#1b4fd0;color:#fff;padding:clamp(70px,11vw,150px) clamp(18px,4vw,72px)}
 .films h2{font-size:clamp(44px,7vw,112px);margin-bottom:.45em}
-.reel{display:grid;gap:clamp(18px,3vw,44px);grid-template-columns:1.35fr 1fr}
+.reel{display:grid;gap:clamp(26px,3.4vw,56px) clamp(18px,3vw,44px);grid-template-columns:repeat(6,minmax(0,1fr))}.reel figure{grid-column:span 2}.reel figure:nth-child(-n+2){grid-column:span 3}
 .reel figure{margin:0}
 .reel button{display:block;width:100%;border:0;padding:0;background:#000;position:relative;aspect-ratio:16/9;overflow:hidden;clip-path:polygon(16px 0,calc(100% - 16px) 0,100% 16px,100% calc(100% - 16px),calc(100% - 16px) 100%,16px 100%,0 calc(100% - 16px),0 16px)}
 .reel video,.reel img{width:100%;height:100%;object-fit:cover;transition:scale .6s var(--ease)}
@@ -139,7 +139,7 @@ dialog .key{margin:12px}
  .roster li{flex:none;scroll-snap-align:center}.roster button{font-size:30px;white-space:nowrap}
  .info{grid-template-columns:1fr}.info p{min-height:5.6em}.hint{display:none}
  .shelf header{align-items:start}
- .reel{grid-template-columns:1fr}
+ .reel{grid-template-columns:minmax(0,1fr)}.reel figure,.reel figure:nth-child(-n+2){grid-column:auto}
  .crew img{position:static;height:auto;width:112%;margin:20px -6% -90px}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.title{height:100svh}}

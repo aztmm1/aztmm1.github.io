@@ -21,7 +21,7 @@ html{background:var(--ink-0);color-scheme:dark;scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){ html{scroll-behavior:auto} }
 body.studio,html.studio body{margin:0;background:var(--ink-0);color:var(--text);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 .studio *,.studio *::before,.studio *::after{box-sizing:border-box}
-.studio img,.studio video{display:block;max-width:100%}
+.studio img,.studio video{display:block;max-width:100%}.studio .xcard img{max-width:none}
 .studio a{color:inherit}
 .studio :focus-visible{outline:2px solid var(--p-acc,var(--gold));outline-offset:3px;border-radius:4px}
 .wrap{width:100%;max-width:calc(var(--wrap) + 2 * var(--gut));margin:0 auto;padding:0 var(--gut)}

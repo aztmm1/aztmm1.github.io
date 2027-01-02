@@ -50,7 +50,8 @@ Their lettering is Cinzel, Cormorant Garamond, Press Start 2P and VT323, all und
 ======================================================================
 MERLIN AND THE KING
 ======================================================================
-Music: Gustav Holst, The Planets, recorded by the United States Air Force Heritage of America Band (public domain).
+Music: thirteen pieces of our own, played on recorded instruments from VS Chamber Orchestra 2: Community Edition by Versilian
+Studios, released under CC0 1.0 (public domain).
 Recorded sounds, all released under CC0 1.0: the Sunset Editorial Sound Effects Library (Craig Smith's USC collection) on the
 Internet Archive; 50 RPG sound effects by Kenney, Fantozzi's Footsteps, 80 CC0 RPG SFX, sfx_breaking_and_falling, RPG Sound Pack
 by artisticdude, sword and sword clash by StarNinjas, and rain-thunder on OpenGameArt.
@@ -59,6 +60,13 @@ The characters stand on base figures and movements by Quaternius, released under
 The voices are AI voices, spoken with the Kokoro speech model (Apache License 2.0).
 The lettering is Cinzel and Cormorant Garamond, under the SIL Open Font License 1.1.
 The game runs on three.js and meshoptimizer, both under the MIT License.
+
+======================================================================
+THE FILM PLAYER
+======================================================================
+Long films on this site are played with hls.js 1.7.5, Copyright (c) 2017 Dailymotion (http://www.dailymotion.com), with parts derived from
+the HLS library for video.js, Copyright (c) 2013-2015 Brightcove. Both are under the Apache License, Version 2.0:
+http://www.apache.org/licenses/LICENSE-2.0. The full notice lies beside the file, in assets/js/hls.LICENSE.txt.
 
 ======================================================================
 BIG SHOULDERS DISPLAY
